@@ -81,7 +81,7 @@ Prompt packs live in `data/` (`prompts.json`, `fibbage.json`, `brands.json`, `ex
 
 ## AI (Ollama / LM Studio)
 
-Copy `config.example.json` to `config.json` to enable AI features. The local configuration is ignored by Git. For example, with Ollama running on the same machine:
+Use `config.example.json` as example to your own configuration file `config.json` to enable AI features. For example, with Ollama running on the same machine:
 
 ```json
 {

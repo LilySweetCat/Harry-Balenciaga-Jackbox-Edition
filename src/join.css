@@ -1,0 +1,212 @@
+.join-page {
+  min-height: 100vh;
+}
+
+:where(.join-page) .join-wrap {
+  min-height: 100vh;
+  padding: 1.25rem;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+:where(.join-page) .join-wrap .brand {
+  font-size: 2rem;
+  line-height: 0.95;
+  margin-bottom: 0.35rem;
+}
+
+:where(.join-page) .form {
+  display: grid;
+  gap: 0.85rem;
+  margin-top: 1.4rem;
+}
+
+:where(.join-page) .me-card {
+  display: flex;
+  gap: 0.9rem;
+  align-items: center;
+  margin: 1rem 0;
+}
+
+:where(.join-page) .waiting {
+  text-align: center;
+  padding: 2rem 1rem;
+  color: var(--muted);
+}
+
+:where(.join-page) .prompt {
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 0.8rem 0 1rem;
+}
+
+:where(.join-page) .stack {
+  display: grid;
+  gap: 0.75rem;
+}
+
+:where(.join-page) .option,
+:where(.join-page) .fav-card {
+  text-align: left;
+  width: 100%;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: rgba(0, 0, 0, 0.35);
+  color: var(--ink);
+  padding: 0.95rem 1rem;
+  font-weight: 600;
+}
+
+:where(.join-page) .option.selected,
+:where(.join-page) .fav-card.selected {
+  border-color: var(--accent);
+  background: rgba(200, 241, 53, 0.12);
+}
+
+:where(.join-page) .judge-vote {
+  padding-bottom: 0.5rem;
+}
+
+:where(.join-page) .judge-action {
+  display: grid;
+  gap: 0.65rem;
+  position: sticky;
+  top: 0.5rem;
+  z-index: 5;
+  background: rgba(10, 11, 13, 0.92);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--line);
+}
+
+:where(.join-page) .judge-action textarea {
+  min-height: 4.5rem;
+}
+
+:where(.join-page) .bool-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+:where(.join-page) .bool-row button {
+  border-radius: 14px;
+}
+
+:where(.join-page) .bool-row button.on {
+  outline: 2px solid var(--accent);
+}
+
+:where(.join-page) .draw-wrap {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  background: #fff;
+}
+
+:where(.join-page) .draw-wrap canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  touch-action: none;
+}
+
+:where(.join-page) .draw-tools {
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.55rem;
+  background: #111;
+}
+
+:where(.join-page) .badge {
+  display: inline-block;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  color: var(--gold);
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+}
+
+:where(.join-page) .tip {
+  padding: 0.75rem 0.9rem;
+  border-radius: 14px;
+  border: 1px dashed rgba(200, 241, 53, 0.45);
+  background: rgba(200, 241, 53, 0.08);
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 0.95rem;
+  line-height: 1.3;
+}
+
+:where(.join-page) .fav-card img,
+:where(.join-page) .option img {
+  display: block;
+  max-width: 100%;
+  max-height: 140px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  margin: 0 auto 0.45rem;
+  border-radius: 10px;
+  background: #fff;
+}
+
+:where(.join-page) .brand-qa {
+  display: grid;
+  gap: 0.35rem;
+  margin-top: 0.45rem;
+  font-size: 0.92rem;
+  line-height: 1.3;
+}
+
+:where(.join-page) .lang-row button.on {
+  outline: 2px solid var(--accent);
+}
+
+:where(.join-page) .pause-indicator {
+  text-align: center;
+  padding: 0.85rem 1.2rem;
+  border-radius: 14px;
+  border: 1px solid var(--danger);
+  background: rgba(255, 90, 106, 0.12);
+  color: var(--danger);
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin-bottom: 0.75rem;
+  animation: pausePulse 1.8s ease-in-out infinite;
+}
+
+@keyframes pausePulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.55;
+  }
+}
+
+:where(.join-page) .percent-slider-wrap {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 0.9rem;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 1rem 1.2rem;
+}
+:where(.join-page) .percent-slider-wrap input[type='range'] {
+  padding: 0;
+  accent-color: var(--accent);
+  background: rgba(0, 0, 0, 0.35);
+}
+:where(.join-page) .percent-value {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: 1.6rem;
+  color: var(--accent);
+  min-width: 3.4rem;
+  text-align: right;
+}

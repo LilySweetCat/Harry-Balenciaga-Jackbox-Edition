@@ -1,0 +1,7 @@
+{
+  "ai": {
+    "url": "",
+    "model": "gemma2:2b",
+    "timeoutMs": 90000
+  }
+}

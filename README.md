@@ -9,8 +9,6 @@ npm install
 npm start
 ```
 
-Install [Git LFS](https://git-lfs.com/) and run `git lfs install` before staging the project for the first time. The files in `video/` and `tutorials/` use Git LFS. Use `git lfs pull` in an existing clone to download them.
-
 - Landing: `http://localhost:3000`
 - TV host: `http://localhost:3000/host`
 - Players: `http://localhost:3000/join`
